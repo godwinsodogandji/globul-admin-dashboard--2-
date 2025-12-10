@@ -1,0 +1,5 @@
+{
+  "name": "Globul Admin Dashboard",
+  "description": "An admin dashboard for managing the Globul platform, including users, creators, content, subscriptions, and analytics. This is the central control panel for platform administrators.",
+  "requestFramePermissions": []
+}
